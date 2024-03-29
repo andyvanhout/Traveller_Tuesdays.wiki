@@ -8,4 +8,4 @@
 
 **Schedule**: Weekly, Tuesday nights. No night works best for everyone, but "Traveller Tuesdays" is alliterative and it works well for me!
 
-Other notes: LGBTQ+ friendly, uses lines and veils and ["pause for a minute"]( https://slyflourish.com/pause_for_a_minute.html) safety tools. Traveller uses six sided dice and occasionally D3's (either a weird die, or taking a six sided die result and dividing in half).
+**Other notes**: LGBTQ+ friendly, uses lines and veils and ["pause for a minute"]( https://slyflourish.com/pause_for_a_minute.html) safety tools. Mongoose Traveller uses six sided dice and occasionally D3's (either a weird die, or taking a six sided die result and dividing in half).
