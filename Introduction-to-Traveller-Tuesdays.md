@@ -1,4 +1,4 @@
-**Starting**: April 9th, 2024, Tuesday at Warpstorm Gaming in Greenfield, WI. Currently planning on a character generation session then (it's own mini-game in Traveller).
+**Currently Happening**: April 9th, 2024, Tuesday at Warpstorm Gaming in Greenfield, WI. Anyone who shows up will get to do a group character creation session for an Islands of the Rift mini-campaign. Traveller character creation is unlike other TTRPGs -- there is dice rolling and a whole lifepath system with triumphs and tragedies!
 
 **System Used**: The latest revision of Mongoose Traveller (2E), with some options out of the Traveller Companion.
 
