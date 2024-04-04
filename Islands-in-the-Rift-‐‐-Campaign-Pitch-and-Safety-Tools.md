@@ -39,5 +39,5 @@ This game will not contain violence towards children, unwanted sexual contact, i
 ### Veils.
 Extended interrogations and direct depictions of torture will be “veiled” off-screen. 
 
-### Pause for a minute"
+### "Pause for a minute"
 If at any time you don’t feel comfortable with the content or direction of the game, say “pause for a second” or "pause for a minute" and we will pause the game and address any concerns. The GM will normalize the use of “pause for a second” by using it to check the pulse and feel of the group. 
