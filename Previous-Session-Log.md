@@ -5,7 +5,7 @@ Our Travellers awaken, from low-berth, more than a little disoriented and with s
 
 While searching the ship, the Travellers found some mysterious unmarked syringes along with the usual low berth drugs. A fellow survivor, Anson (who initially recalled her name as Arden, the same as one of the characters), assisted the party in searching for supplies and escaping the ship. 
 
-The Travellers escaped from the in-system smallhauler, and they found themselves on an Earth-like planet with a breathable atmosphere. A couple of miles away a radio beacon could be viewed above some overgrown canopy The canopy was particularly overgrown, but the party was able to use a ship's cutlass to cut through some of the thick underbrush and make the trek in only about one hour.
+The Travellers escaped from the in-system smallhauler, and they found themselves on an Earth-like planet with a breathable atmosphere. A couple of miles away a radio tower could be viewed above some overgrown canopy The canopy was particularly overgrown, but the party was able to use a ship's cutlass to cut through some of the thick underbrush and make the trek in only about one hour.
 
 The Travellers made their way through the underbrush, and uncovered a body, seemingly from the ship. He was missing any personal effects he had on him.
 
