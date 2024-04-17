@@ -13,7 +13,7 @@ The Travellers arrived at Prospecting Site Nine, greeting by an armed Katerina a
 
 The party completed multiple projects before nightfall, enabled one buggy and nearly enabled a second, jerry-rigged remotely detonated bombs from seismic charges, and reinforced some makeshift barricades to provide chokepoints for incoming creepers.
 
-Rather than stand toe-to-toe to incoming hordes of swarming Creepers, the party opted to ride out the night in storage garages, with an autobot and buggys blocking the door. The party encountered a small wave just at nightfall before retreating, and was able to make it through the night.
+Rather than stand toe-to-toe to incoming hordes of swarming Creepers, the party opted to ride out the night in storage garages, with an autobot and buggys blocking the doors. The party encountered a small wave just at nightfall before retreating, and was able to make it through the night.
 
 On morning, significant damage was done to the electrical structure of the camp, the modular hab modules are trashed, and the main reactor and lights are now beyond repair without additional materials. The radio antenna tower and it's backup generated were releatively unscathed and Corey had it operational a few hours after nightfall and was able to radio in help, which will arrive before next nightfall.
 
