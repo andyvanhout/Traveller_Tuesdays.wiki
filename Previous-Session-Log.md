@@ -17,5 +17,5 @@ Rather than stand toe-to-toe to incoming hordes of swarming Creepers, the party 
 
 On morning, significant damage was done to the electrical structure of the camp, the modular hab modules are trashed, and the main reactor and lights are now beyond repair without additional materials. The radio antenna tower and it's backup generated were releatively unscathed and Corey had it operational a few hours after nightfall and was able to radio in help, which will arrive before next nightfall.
 
-## Session 0
+## Session 00
 The assembled players ran through a group character creation session. See [_Islands in the Rift_](/andyvanhout/Traveller_Tuesdays/wiki/Islands-in-the-Rift-‐‐-Campaign-Pitch-and-Safety-Tools) for a campaign pitch, lines and veils, and other safety tools.
