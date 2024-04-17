@@ -1,3 +1,5 @@
+Back to [[Currently Happening]]
+
 ## Session 01
 Our Travellers awaken, from low-berth, more than a little disoriented and with some unexplained short-term memory lost. They seem to be aboard an unknown ship in rough condition, tilted, and taking on water. The past couple of days are a little hazy, but some time ago the Travellers were in Tobia, working with an Imperial Intelligence handler and accepting a job in the Reft sector, specifically the Old Islands and Subsectors. They were due to arrive at the naval base in Zuflucht for a briefing on the mission.
 
