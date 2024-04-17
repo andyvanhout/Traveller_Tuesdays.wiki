@@ -1,7 +1,9 @@
-**Next Event**: Tuesday 2024-04-16 (April 16th, 2024).
+**Next Event**: Tuesday 2024-04-23 (April 23rd, 2024).
 
-**Current Session**: 
+## Current Session
+On a strange (still unknown, though the party hasn't asked yet) planet, the dawn has arisen over Sternmore Minerals Prospecting Site Nine. Katerina and Corey seem keen and thrilled to escape, while Hambley and Seyelle are avoiding much contact with the Travellers and survivors. The camp doctor and medic is inventorying the remains of his medical lab and acts as a go-between for all the groups.
 
-(The mini-campaign will start with a modified pre-published adventure Flatlined).
+Before the Travellers leave, Hambley has a request for the party.
+
 
 [[Previous Session Log]] 
