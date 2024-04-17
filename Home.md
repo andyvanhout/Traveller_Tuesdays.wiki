@@ -1,6 +1,6 @@
 See [[Currently Happening]] for the latest and most up-to-date information on upcoming games.
 
-**Overview**: Traveller Tuesdays started on April 9th, 2024 and is currently run by GM/Referee Andrew Van Hout. We currently meet at [Warpstorm Games and Lounge](https://www.warpstormmke.com/) in Greenfield, Wisconsin starting at 6:00pm central time.
+**Overview**: Traveller Tuesdays started on April 9th, 2024 and is currently run by GM/Referee Andrew Van Hout. We currently meet at [Warpstorm Games and Lounge](https://www.warpstormmke.com/) in Greenfield, Wisconsin starting at 7:00pm central time.
 
 **System Used**: The latest revision of Mongoose Traveller (2E), with some options out of the Traveller Companion.
 
