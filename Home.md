@@ -6,7 +6,7 @@ See [[Currently Happening]] for the latest and most up-to-date information on up
 
 **Style**: Traveller is space opera with a sprinkling of "hard" science fiction. Add a heavy "Age of Sail" influence and a dose of retro-futurism from the 1970s and 1980s and you've got yourself Traveller. One of the most popular Traveller settings, referred to as "The Golden Age of the Third Imperium", has things like haughty nobles, ruthless pirates, ancient aliens, cosmic horrors, dubious mega-corporations, and speculative traders flying tin cans just trying to pay next month's ships mortgage.
 
-**Session Duration**: Two to three hours, running from 6:00p to 9:00pm.
+**Session Duration**: Two to three hours, running from 7:00p to 9:30pm.
 
 **Schedule**: Weekly, Tuesday nights. "Traveller Tuesdays" is alliterative and it works well for me!
 
