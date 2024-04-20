@@ -15,7 +15,7 @@ The party completed multiple projects before nightfall, enabled one buggy and ne
 
 Rather than stand toe-to-toe to incoming hordes of swarming Creepers, the party opted to ride out the night in storage garages, with an autobot and buggys blocking the doors. The party encountered a small wave just at nightfall before retreating, and was able to make it through the night.
 
-On morning, significant damage was done to the electrical structure of the camp, the modular hab modules are trashed, and the main reactor and lights are now beyond repair without additional materials. The radio antenna tower and it's backup generated were releatively unscathed and Corey had it operational a few hours after nightfall and was able to radio in help, which will arrive before next nightfall.
+On morning, significant damage was done to the electrical structure of the camp, the modular hab modules are trashed, and the main reactor and lights are now beyond repair without additional materials. The radio antenna tower and it's backup generator were trashed beyond repair, but the buggys and autobot that were moved in front of the garages are fine.
 
 ## Session 00
 The assembled players ran through a group character creation session. See [_Islands in the Rift_](/andyvanhout/Traveller_Tuesdays/wiki/Islands-in-the-Rift-‐‐-Campaign-Pitch-and-Safety-Tools) for a campaign pitch, lines and veils, and other safety tools.
