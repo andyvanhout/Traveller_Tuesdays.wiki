@@ -3,7 +3,7 @@ Back to [[Currently Happening]]
 ## Session 02
 - [[Corey Shiro]] confirmed help was on the way after getting the radio tower patched up and comms through.
 - The party investigated the camp.
-	- [[Hambley Tommerman]] tried to lure the adventurers out into the wilderness to bring back the body of Davide and "take care" of them there. The Travellers had reasonable arguments for not doing that, he had to relent.
+	- [[Hambley Tommerman]] tried to lure the adventurers out into the wilderness to bring back the body of his deceased crewmember Davide. His unstated and probably obvious intention was to "take care" of some or all the Travellers away from camp. The Travellers had reasonable arguments for not doing any of that or traipsing around in the wilderness after surviving an encounter with giant murder spider scorpions, so Hambley had to relent.
 	- The party uncovered [[Telford 'Abe' Abergevenny]]'s gambling accessories and a vial of the Creeper substance.	
 	- [[Seyelle Mikolos]] went to Plan B and overloaded the busted fusion reactor.
 		- [[Sami Rivera]] noticed something was awry with the repairs and shut it down.
