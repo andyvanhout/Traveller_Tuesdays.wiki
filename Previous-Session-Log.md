@@ -1,6 +1,6 @@
 Back to [[Currently Happening]]
 
-##Session 02
+## Session 02
 - [[Corey Shiro]] confirmed help was on the day after getting the radio tower patched up and comms through.
 - The party investigated the camp.
 	- [[Hambley Tommerman]] tried to lure the adventurers out into the wilderness to bring back the body of Davide and "take care" of them there. The Travellers had reasonable arguments for not doing that, he had to relent.
