@@ -1,5 +1,23 @@
 Back to [[Currently Happening]]
 
+##Session 02
+- [[Corey Shiro]] confirmed help was on the day after getting the radio tower patched up and comms through.
+- The party investigated the camp.
+	- [[Hambley Tommerman]] tried to lure the adventurers out into the wilderness to bring back the body of Davide and "take care" of them there. The Travellers had reasonable arguments for not doing that, he had to relent.
+	- The party uncovered [[Telford 'Abe' Abergevenny]]'s gambling accessories and a vial of the Creeper substance.	
+	- [[Seyelle Mikolos]] went to Plan B and overloaded the busted fusion reactor.
+		- [[Sami Rivera]] noticed something was awry with the repairs and shut it down.
+- When [[Hambley Tommerman]] and [[Seyelle Mikolos]] tried to bail on the camp in a buggy and link up at a rendezvous site, hoping the fusion reactor overloaded and exploded --[[Jarl Arden DeXiou]] just up and shot [[Hambley Tommerman]]. Funny what a laser rife does with no armor (instantly down).
+- Next round he shot [[Seyelle Mikolos]]. [[Dr Ellis Eckland]] stabbed [[Telford 'Abe' Abergevenny]] with a syringe of the psychoactive substance. Our Travellers dismantled a skill-jacking ring and turned over the evidence of a rendezvous site and the presence of lowberths on a smallhauler to Sternmore investigators. The Travellers were not charged with any crime, and Corey, Katerina, or Anson didn't say anything.
+- The Travellers took working passage to Zuflucht. 5 weeks of travel
+- They met [[Roman Eade]] and were briefed on the mission. Find *The Perfect Stranger* and return it and its data cores back to the naval base in Zuflucht.
+- ImpInt paid for the party's passage to Amondiage as the best lead, though Acadie was offered as a possible location, though a more problematic one. New Home or Colchis were other options, but the best lead was on Amondiage.
+- The party arrived in Amondiage and began investigating. The TAS lounge had a merchant who was just at Acadie who ran into The Perfect Stranger, which has been docked in a berth for months now. The port authority at Acadie needs to wait a full year before they can sell it, but it sounds like they're already sick of it.
+- There was an accident report filed from Acadie. It's clinical and pretty sanitized and doesn't really say what happened to the ship.
+- The Travellers uncovered the bad Yelp Reviews.
+- The Travellers arrived in Acadie without incident (one week).
+- They literally landed right next to *The Perfect Stranger* in the berthing dock next over.
+
 ## Session 01
 Our Travellers awaken, from low-berth, more than a little disoriented and with some unexplained short-term memory lost. They seem to be aboard an unknown ship in rough condition, tilted, and taking on water. The past couple of days are a little hazy, but some time ago the Travellers were in Tobia, working with an Imperial Intelligence handler and accepting a job in the Reft sector, specifically the Old Islands and Subsectors. They were due to arrive at the naval base in Zuflucht for a briefing on the mission.
 
