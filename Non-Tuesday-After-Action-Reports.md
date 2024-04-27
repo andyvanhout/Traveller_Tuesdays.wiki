@@ -18,7 +18,7 @@ The following is a report based on interviews with the survivors after their res
 
 Survivors were quick to establish radio contact with one another, and noticed two additional pods having made landfall but failed to respond to radio hails. Survivors reported that for their first official act, they immediately split up in order to simultaneously investigate both locations.
 
-The Imperial Interstellar Scouts Service strongly encourages, in emergency survival situations, that Imperial Citizens should generally remain in a single group for ease of communication and coordinating survival activities.
+**The Imperial Interstellar Scouts Service strongly encourages, in emergency survival situations, that Imperial Citizens should generally remain in a single group for ease of communication and coordinating survival activities.**
 
 One escape pod did not contain its intended passenger, while the second "escape pod" was *The Matthvein's* Emergency Vehicular Sled, which successfully made landfall within its designated specification (within 10km of other landed escape pods). 
 
@@ -34,7 +34,7 @@ During a period of additional wilderness travel, the survivors encountered signi
 
 Multiple survivors also make a note of the importance of an informal camp mascot, a native fauna that the Scouts Service has designated a *Marsh-Hunter*, an omnivorous/carnivorous amphibious scavenger approximately the size of a medium Terran dog. Survivors named the creature **Chomper** and had some success inducing it into tameness by supplying it with rations.
 
-The Scouts Service emphatically does not endorse feeding local wildlife with survival rations or attempting to tame unknown wild animals.
+**The Imperial Interstellar Scouts Service emphatically does not endorse feeding local wildlife with survival rations or attempting to tame unknown wild animals.**
 
 ``` Begin redacted material ```
 
