@@ -18,7 +18,7 @@ The following is a report based on interviews with the survivors after their res
 
 Survivors were quick to establish radio contact with one another, and noticed two additional pods having made landfall but failed to respond to radio hails. Survivors reported that for their first official act, they immediately split up in order to simultaneously investigate both locations.
 
-The Imperial Interstellar Scouts Service strongly encourages, in emergency survival situations, that survivors should generally remain in a single group for ease of communication and coordinating survival activities.
+The Imperial Interstellar Scouts Service strongly encourages, in emergency survival situations, that Imperial Citizens should generally remain in a single group for ease of communication and coordinating survival activities.
 
 One escape pod did not contain its intended passenger, while the second "escape pod" was *The Matthvein's* Emergency Vehicular Sled, which successfully made landfall within its designated specification (within 10km of other landed escape pods). 
 
