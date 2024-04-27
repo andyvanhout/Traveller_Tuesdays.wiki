@@ -1,6 +1,6 @@
 ## 2024.04.26 at Oddwillow's Game Haven
 
-### Incident Report -- Instuv
+### Incident Report: Instuv
 #### Written by the Imperial Interstellar Scouts Service in investigation of *The Mathvein Incident*
 Year 1085 of the Calendar of the Third Imperium.
 
