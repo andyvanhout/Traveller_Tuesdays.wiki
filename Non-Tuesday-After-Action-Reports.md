@@ -1,4 +1,4 @@
-## Friday Night Traveller -- 2024.04.26 at Oddwillow's Game Haven
+## 2024.04.26 at Oddwillow's Game Haven
 
 ### Incident Report -- Instuv
 #### Written by the Imperial Interstellar Scouts Service in investigation of *The Mathvein Incident*
