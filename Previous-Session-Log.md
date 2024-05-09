@@ -3,23 +3,27 @@ Back to [[Currently Happening]]
 ## Session 03
 - The party arrived on Acadie and did not immediately claim the ship.
 - After mingling with the locals starport bar and clandestinely breaking into *The Perfect Stranger*, the party was able to scope out the ship and determine a few things:
-  - The ship's intel data core was missing.  The ships locker had been expertly broken into and contents stolen.  The ships logs had been copied and downloaded.
+  - The ship's intel data core was missing.
+  - The ships locker had been expertly broken into and contents stolen.
+  - The ships logs had been copied and downloaded.
   - The ship had been deliberately and methodically sabotaged, in a way that would delay immediate take off by a few days.
-- The Ships Launch was missing, records indicated it departed with five people to Houillon the morning before the crash.
-- The party found a local report concerning the crash of the ship at Houillon, including a firefight and reports of casualties.
-- The party reclaimed the ship for Cr37500, half of the charged berthing fees.
+  - Sami found files related to a **Drop Point Hotel** on the planet **Herzenslust**. What **Drop Point Hotel** contains is somewhat ambiguous, but it seemed to be an important location for the previous crew.
+- Separately, the Travellers learned from public manifests that the Ships Launch was missing, records indicated it departed with five people to Houillon the morning before the crash.
+- The party found an unsuppressed (if biased) local news article concerning the crash of the ship at Houillon, including eyewitness reports of a firefight and casualties.
+- The party negotiated to reclaimed the ship for Cr37500, half of the charged berthing fees.
 - The party hired repair workers to patch up and inspect the ship for Cr2000.
-- The Travellers found a cache of hard currency, and found files related to a **Drop Point Hotel** on the planet **Herzenslust**. What **Drop Point Hotel** contains is somewhat ambiguous, but it seemed to be an important location for the previous crew.
+  - The repair workers noted the party might not want to bring much attention to the hidden aft turrets.
+- The Travellers found a cache of hard currency, Cr100,000.
 - The party noted that some food delivery they ordered was *not* from the same restaurant they placed the order from.
 - The party investigated Houillon, and learned the listing of the survivors and eyewitness accounts did *not* match the original crew manifest given to them by Imperial representatives on Zuflucht. An extra crewperson, Nassa Merrix, was among the deceased. **Walter Collins** was not among the dead.
 - The party broke into a local warehouse and confirmed rumors of weapons distribution, but found no hard evidence that *this* particular warehouse was connected with weapons caches. In fact, a supervisory terminal seemed to rule out the warehouse, but possibly the twice monthly protests at it are used as a distraction.
 - The party decided not to break into the local mines, though they did talk to a Sternmetal Horizon's foreman who mentioned the labor protests and how they coincided with the crash 8 months ago. The mine has occasionally been left empty due to the protests outside the local warehouse.
 - The party returned to Capital City and prepared to depart, but wanted to make some final investigations regarding the restaurant mix up.
-	- On the way, they were tailed by three unknown operatives. The party decided direct confrontation was the best sort of confrontation, and opened fire.
-	- One operative died. The rest escaped. The operative's personal datapad appeared to be tied to vital signs and began formatting and erasing information when then the party looked at it.
+  - On the way, they were tailed by three unknown operatives. The party decided direct confrontation was the best sort of confrontation, and opened fire.
+  - One operative died. The rest escaped. The operative's personal datapad appeared to be tied to vital signs and began formatting and erasing information when then the party looked at it.
 - The party arrived at the restaurant they previously received food from and talked to the delivery boy and the on-shift manager. Both were relatively bewildered by all the compliments being paid to them, and they divulged that an **Alice Thowood** ordered the delivery, talked with the delivery boy afterward, and left both a phone number and an address at a local high-rise hotel, a room overlooking the starport.
 - The Travellers went to the listed hotel room, to find it *very* recently abandoned.  An intact datapad with a trove of information was recovered. The Travellers were able to crack some initial encryption and get a treasure trove of data, including a loose sketch of the events leading up to today.
-	- The data didn't include which planetary system these operatives belonged to, but did include several code names, aliases, and tidbits.
+  - The data didn't include which planetary system these operatives belonged to, but did include several code names, aliases, and tidbits.
 
 ## Session 02
 - [[Corey Shiro]] confirmed help was on the way after getting the radio tower patched up and comms through.
