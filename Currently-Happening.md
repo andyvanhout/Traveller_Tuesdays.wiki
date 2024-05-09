@@ -1,8 +1,8 @@
-**Next Event**: Tuesday 2024-05-07 (May 5th, 2024).
+**Next Event**: Tuesday 2024-05-14 (May 14th, 2024).
 
 ## Current Session
-Having located _The Perfect Stranger_ on Acadie at the starport, certainly the next session will be over in 15 minutes, as the Travellers will use their paperwork to legally re-claim the ship and it will definitely be flyable and they'll definitely be on their way in no time.
+Our Travellers have paid off berthing fees of The Perfect Stranger and are getting ready to leave Acadie, likely passing through Colchis and New Home with an eventual destination of Herzenslust.
 
-Easy peasy, right? What could possibly go wrong?
+Travellers have tentatively decided to take on passengers and available cargo to use as a cover for _The Perfect Stranger's_ activities.
 
 [[Previous Session Log]] 
