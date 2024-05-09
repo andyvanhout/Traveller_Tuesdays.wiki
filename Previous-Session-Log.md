@@ -3,8 +3,8 @@ Back to [[Currently Happening]]
 ## Session 03
 - The party arrived on Acadie and did not immediately claim the ship.
 - After mingling with the locals starport bar and clandestinely breaking into *The Perfect Stranger*, the party was able to scope out the ship and determine a few things:
- - The ship's intel data core was missing.  The ships locker had been expertly broken into and contents stolen.  The ships logs had been copied and downloaded.
- - The ship had been deliberately and methodically sabotaged, in a way that would delay immediate take off by a few days.
+  - The ship's intel data core was missing.  The ships locker had been expertly broken into and contents stolen.  The ships logs had been copied and downloaded.
+  - The ship had been deliberately and methodically sabotaged, in a way that would delay immediate take off by a few days.
 - The Ships Launch was missing, records indicated it departed with five people to Houillon the morning before the crash.
 - The party found a local report concerning the crash of the ship at Houillon, including a firefight and reports of casualties.
 - The party reclaimed the ship for Cr37500, half of the charged berthing fees.
