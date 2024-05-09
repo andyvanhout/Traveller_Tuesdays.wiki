@@ -14,7 +14,7 @@ Back to [[Currently Happening]]
 - The party hired repair workers to patch up and inspect the ship for Cr2000.
   - The repair workers noted the party might not want to bring much attention to the hidden aft turrets.
 - The Travellers found a cache of hard currency, Cr100,000.
-- The party noted that some food delivery they ordered was *not* from the same restaurant they placed the order from.
+- The party noted that the food delivery they ordered was *not* from the restaurant they placed the order from.
 - The party investigated Houillon, and learned the listing of the survivors and eyewitness accounts did *not* match the original crew manifest given to them by Imperial representatives on Zuflucht. An extra crewperson, Nassa Merrix, was among the deceased. **Walter Collins** was not among the dead.
 - The party broke into a local warehouse and confirmed rumors of weapons distribution, but found no hard evidence that *this* particular warehouse was connected with weapons caches. In fact, a supervisory terminal seemed to rule out the warehouse, but possibly the twice monthly protests at it are used as a distraction.
 - The party decided not to break into the local mines, though they did talk to a Sternmetal Horizon's foreman who mentioned the labor protests and how they coincided with the crash 8 months ago. The mine has occasionally been left empty due to the protests outside the local warehouse.
