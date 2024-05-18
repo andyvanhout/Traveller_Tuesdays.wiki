@@ -1,5 +1,24 @@
 Back to [[Currently Happening]]
 
+## Session 04
+Notable editions are two hired hands from Acadie to help with some crew vacancies.
+- Jimmy Brivans
+- Lawry Hillee
+
+The Travellers loaded up on bulk freight, mail, and departed Acadie after determining their chances of finding the remaining operatives were minimal.
+
+They received and offer from a Vargr antiquities dealer, Hazel Kfonrreza, to take a parcel of commemorative coins for collectors to an associate, Josef Marrac, who works out of Bravna's Curiosities.
+
+After a bit of cat and mouse and "personal communicator" tag, the party was able to get a hold of Josef and set up a meeting at _Alef and Son's Tasty Schwarma For Humans_, an Aslan establishment that got into the human food service business. While in the middle of the coin exchange, Alef's was robbed by a band of local thugs armed with knives and switchblades. The Travellers, having previously swapped the coins from the container they came in, were able to diffuse the robbery and hand over an a locked leather (if empty) briefcase.
+
+Ever grateful, Josef revealed some information he had uncovered from his own contacts, and remarked that if the party was ever in need of work, he was certain he could find something.
+
+The party departed Colchis for New Home without further incident. Arriving on New Home, however, the party was presented a grounding order from the port authority, demanding a space worthiness inspection.
+
+Dr. Ecklund noted that there were some legal irregularities with the grounding order -- namely an explicit reason for the grounding order was not stated. Port Authority Supervisor Abby Cottel called in a local magistrate, and confirmed that the grounding order was insufficient, but she could verbally relay the reason for the order to "cure" the provision. She did -- The Perfect Stranger has been accused of acts of piracy and port inspectors want to collect evidence of The Perfect Stranger in the act.
+
+Our Travellers immediately hired an attorney on New Home and sent a cease and desist to stop any potential inspections. After discussing their options with Keith Ballard esq, Ballard told the Travellers to hold tight for the evening while he investigated 1) who submitted the tip that The Perfect Stranger were pirates and 2) see if he could find a way to expedite the process of removing the Grounding Order without requiring a space-worthiness inspection.
+
 ## Session 03
 - The party arrived on Acadie and did not immediately claim the ship.
 - After mingling with the locals starport bar and clandestinely breaking into *The Perfect Stranger*, the party was able to scope out the ship and determine a few things:
