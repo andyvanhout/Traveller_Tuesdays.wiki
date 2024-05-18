@@ -1,8 +1,6 @@
-**Next Event**: Tuesday 2024-05-14 (May 14th, 2024).
+**Next Event**: Tuesday 2024-05-21 (May 21th, 2024).
 
 ## Current Session
-Our Travellers have paid off berthing fees of _The Perfect Stranger_ and are getting ready to leave Acadie, likely passing through Colchis and New Home with an eventual destination of Herzenslust.
-
-Travellers have tentatively decided to take on passengers and available cargo to use as a cover for _The Perfect Stranger's_ activities.
+After having navigated through the world of commemorative coin collecting and a tasty schwarma bar, our Travellers landed on [New Home](https://travellermap.com/?p=-67.983!15.5!7&options=9023&routes=0) (Reft 1925). The port authority promptly issued a Grounding Order and demanded a space worthiness inspection of _The Perfect Stranger_.
 
 [[Previous Session Log]] 
