@@ -1,5 +1,27 @@
 Back to [[Currently Happening]]
 
+## Session 05
+The short of it is our party returned to Zuflucht as Big Damn Heroes.
+
+Sami Rivera has decided to retire after receiving payment.
+
+The Travellers received a briefing from their attorney, Keith Ballard, esq.
+- The Neubayern embassy put in the tip that our party were pirates.
+- He was able to lift the Grounding Order by pulling a favor with the port authority. An unpopular cargo shipment was required to either Sturgeon's Law or Elysee.
+- The Travellers chose to deliver some lab equipment to a station orbiting one of the satellites in the out system.
+
+The lab ship, _The Calendula_, appeared to have suffered some sort of accident by the time The Perfect Stranger arrived. The perfect stranger did some initial investigation, tripped a makeshift trap that wounded Dr. Ecklund, and encountered a Vargr scientist who was exhibiting altered states of consciousness and (long story) had participated in cannibalism of some of the other crew.
+
+The crew of _The Perfect Stranger_ left the lab ship to its fate.
+
+Arriving on Herzenslust, the party arrived at the Drop Point Hotel coordinates and retrieved a backup of the data core that was stashed by the prior intel team some months ago.
+
+A group of hired thugs was sent to beat up the Travellers. Firearms dissuaded escalation of the combat.
+
+The Travellers encountered a ship, the Ershi, on their way back to Zuflucht. A firefight broke out, which _The Perfect Stranger_ prevailed.
+
+Op success. The Imperial Intelligenc Handler forwarded the agreed upon payment to the Travellers. He has a proposed long-term mission if the Travellers are interested, and Denn and Dr. Ecklund seem amendable. Sami Rivera is looking to retire with his half a million credit payout.
+
 ## Session 04
 Notable editions are two hired hands from Acadie to help with some crew vacancies.
 - Jimmy Brivans
