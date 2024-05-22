@@ -1,5 +1,34 @@
-## 2024.04.26 at Oddwillow's Game Haven
+## 2024.05.20 at Oddwillow's Game Haven
 
+###  Lysani Laboratories, For Immediate Release
+Date: 103-1105
+
+We here at Lysani Laboratories take corporate culture, safety, and operational security with utmost seriousness. This is why it is with a heavy and sad heart we regret to inform the public that -- despite our best efforts and strict adherence to all Imperial laws, regulations, and safety protocols -- an unfortunate security lapse by a member of the team resulted in a cascade reaction with some research materials in an auxiliary laboratory on The Calendula in orbit above [Neon (Reft 0216)](https://travellermap.com/?p=-82.705!24!7&options=9023&routes=0) that caused all staff members to instantly perish.
+
+We deeply regret the loss of life, and our preliminary investigations offer us a fairly detailed picture of the incident. We fully intend to hold any parties associated with the security lapse responsible for their crimes. We also here at Lysani implore the Duke of Tobia to make the family of the victims whole.
+
+Investors, business partners, and especially our ship leasing company _Scientific Charters_ should be put at ease that no permanent damage was done to _The Calendula_ and research should only be delayed by two weeks time. Scientific research and the freedom of academia must never be impeded and we cannot let an unfortunate circumstance get in the way of good science. For the victims, we will find a way forward holding them in our memory and never forgetting that their lives were given for the cause of the betterment of _all_ of sophont-kind.
+
+Lysani Laboratories Public Relations
+
+### Internal: Sternmetal Horizon's Status Report
+Date: 103-1105
+An abandoned pinnace was found making landfall 200km outside Prospecting Site 10, registered to Lysani Laboratories. Lysani procurement is out of their goddamned mind, they proposed paying us to destroy the ship or forwarding the coordinates so they can send a demolitions team to do it themselves. Weird company, we never were sure how they got all the money to do all the nonsense they do.
+
+Cryptically, the Lysani representative I spoke to told us we should think about increasing security at our prospecting sites outside of the downport. That seems ominous. I'll put in a change-order request and we'll see if we can hire some mercs for temporary duty.
+
+### Tobian Incident Report Update: _Willow Dawn_
+Date: 110-1105
+Status: Reported Missing in Action
+Last known location: [Acrid (Trojan Reach 2722)](https://travellermap.com/?p=-82.705!24!7&options=9023&routes=0)
+Duration of status: 25 Imperial Calendar weeks.
+No new updates. Moving to cold case assignment.
+
+
+
+
+
+## 2024.04.26 at Oddwillow's Game Haven
 ### Incident Report: Instuv
 #### Written by the Imperial Interstellar Scouts Service in investigation of *The Mathvein Incident*
 Year 1085 of the Calendar of the Third Imperium.
