@@ -12,16 +12,16 @@ Investors, business partners, and especially our ship leasing company _Scientifi
 Lysani Laboratories Public Relations
 
 ### Internal: Sternmetal Horizon's Status Report
-Date: 103-1105
-An abandoned pinnace was found making landfall 200km outside Prospecting Site 10, registered to Lysani Laboratories. Lysani procurement is out of their goddamned mind, they proposed paying us to destroy the ship or forwarding the coordinates so they can send a demolitions team to do it themselves. Weird company, we never were sure how they got all the money to do all the nonsense they do.
+Date: 103-1105 <br>
+An abandoned pinnace was found making landfall 200km outside Prospecting Site 10, registered to Lysani Laboratories. Lysani procurement is out of their goddamned mind, they proposed paying us to destroy the ship or forwarding the coordinates so they can send a demolitions team to do it themselves. Weird company, we never were sure how they got all the money to do all the nonsense they do. <br> <br>
 
 Cryptically, the Lysani representative I spoke to told us we should think about increasing security at our prospecting sites outside of the downport. That seems ominous. I'll put in a change-order request and we'll see if we can hire some mercs for temporary duty.
 
 ### Tobian Incident Report Update: _Willow Dawn_
-Date: 110-1105
-Status: Reported Missing in Action
-Last known location: [Acrid (Trojan Reach 2722)](https://travellermap.com/?p=-82.705!24!7&options=9023&routes=0)
-Duration of status: 25 Imperial Calendar weeks.
+Date: 110-1105 <br> <br>
+Status: Reported Missing in Action <br>
+Last known location: [Acrid (Trojan Reach 2722)](https://travellermap.com/?p=-82.705!24!7&options=9023&routes=0) <br>
+Duration of status: 25 Imperial Calendar weeks. <br>
 No new updates. Moving to cold case assignment.
 
 
